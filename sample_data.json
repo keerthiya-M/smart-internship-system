@@ -1,0 +1,99 @@
+[
+  {
+    "name": "Keerthiya Raj",
+    "email": "keerthiya@gmail.com",
+    "college": "PSG College of Technology",
+    "skills": [
+      "Python",
+      "SQL",
+      "Excel"
+    ],
+    "preferred_role": "Data Analyst",
+    "availability": "Immediate",
+    "gpa": 9.1,
+    "college_tier": 2,
+    "experience_years": 1.5
+  },
+  {
+    "name": "Arjun Sharma",
+    "email": "arjun.sharma@yahoo.com",
+    "college": "IIT Madras",
+    "skills": [
+      "Python",
+      "Machine Learning"
+    ],
+    "preferred_role": "ML Engineer",
+    "availability": "1 Month",
+    "gpa": 8.7,
+    "college_tier": 1,
+    "experience_years": 2.0
+  },
+  {
+    "name": "Priya Nair",
+    "email": "priya.nair@outlook.com",
+    "college": "NIT Trichy",
+    "skills": [
+      "SQL",
+      "Excel",
+      "Tableau"
+    ],
+    "preferred_role": "Data Analyst",
+    "availability": "Immediate",
+    "gpa": 7.8,
+    "college_tier": 1,
+    "experience_years": 0.5
+  },
+  {
+    "name": "Duplicate Keerthiya",
+    "email": "keerthiya@gmail.com",
+    "college": "Anna University",
+    "skills": [
+      "Python"
+    ],
+    "preferred_role": "Data Analyst",
+    "availability": "3 Months",
+    "gpa": 7.2,
+    "college_tier": 2,
+    "experience_years": 0.0
+  },
+  {
+    "name": "Incomplete Applicant",
+    "email": "",
+    "college": "VIT Vellore",
+    "skills": [],
+    "preferred_role": "Data Analyst",
+    "availability": "Immediate",
+    "gpa": null,
+    "college_tier": null,
+    "experience_years": null
+  },
+  {
+    "name": "Ravi Kumar",
+    "email": "ravi.kumar@gmail.com",
+    "college": "SRM University",
+    "skills": [
+      "Excel"
+    ],
+    "preferred_role": "Business Analyst",
+    "availability": "3 Months",
+    "gpa": 6.5,
+    "college_tier": 3,
+    "experience_years": 0.0
+  },
+  {
+    "name": "Sneha Patel",
+    "email": "sneha.patel@gmail.com",
+    "college": "BITS Pilani",
+    "skills": [
+      "Python",
+      "SQL",
+      "Excel",
+      "Power BI"
+    ],
+    "preferred_role": "Data Analyst",
+    "availability": "Immediate",
+    "gpa": 8.9,
+    "college_tier": 1,
+    "experience_years": 3.0
+  }
+]
